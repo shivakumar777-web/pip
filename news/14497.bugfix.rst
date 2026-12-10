@@ -1,0 +1,1 @@
+Reject candidates with invalid ``Requires-Python`` specifiers unless ``--ignore-requires-python`` is specified.
