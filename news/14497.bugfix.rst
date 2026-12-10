@@ -1,0 +1,1 @@
+Reject index links with an invalid ``Requires-Python`` specifier instead of treating them as compatible with all Python versions, unless ``--ignore-requires-python`` is specified.

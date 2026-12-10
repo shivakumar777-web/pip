@@ -78,6 +78,14 @@ def _check_link_requires_python(
             version_info=version_info,
         )
     except specifiers.InvalidSpecifier:
+        if not ignore_requires_python:
+            logger.verbose(
+                "Skipping link with invalid Requires-Python (%r): %s",
+                link.requires_python,
+                link,
+            )
+            return False
+
         logger.debug(
             "Ignoring invalid Requires-Python (%r) for link: %s",
             link.requires_python,
